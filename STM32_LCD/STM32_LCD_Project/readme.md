@@ -9,6 +9,6 @@ Performance testing can be done using the GPIO pins:
 - VSYNC_FREQ  - PF13 (CN10 - pin 2)
 - RENDER_TIME - PF14 (CN10 - pin 8)
 - FRAME_RATE  - PF15 (CN10 - pin 12)
-- MCU_ACTIVE  - PG7  (CN10 - pin 14)
+- MCU_ACTIVE  - PC8  (CN8 - pin 2)
 
 The USER button (B1 on STM32U575ZI-NUCLEO board, which is connected to PC13 on the MCU) is implemented in the TBS and is mapped to the button key 1.
