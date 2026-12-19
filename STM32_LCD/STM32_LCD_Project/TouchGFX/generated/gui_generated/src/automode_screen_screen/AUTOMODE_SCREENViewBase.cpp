@@ -28,7 +28,7 @@ AUTOMODE_SCREENViewBase::AUTOMODE_SCREENViewBase() :
     AUTOMODE_TEXT.setTypedText(touchgfx::TypedText(T___SINGLEUSE_7R0H));
     add(AUTOMODE_TEXT);
 
-    scrollableContainer1.setPosition(270, 3, 47, 47);
+    scrollableContainer1.setPosition(6, 2, 47, 47);
     scrollableContainer1.setScrollbarsColor(touchgfx::Color::getColorFromRGB(0, 0, 0));
     scrollableContainer1.setScrollbarsAlpha(255);
     fondoCasita.setBitmap(touchgfx::Bitmap(BITMAP_ALTERNATE_THEME_IMAGES_WIDGETS_BUTTON_ICON_ROUNDED_HUGE_FILL_PRESSED_ID));
@@ -44,19 +44,19 @@ AUTOMODE_SCREENViewBase::AUTOMODE_SCREENViewBase() :
     add(scrollableContainer1);
 
     setup_background.setBitmap(touchgfx::Bitmap(BITMAP_ALTERNATE_THEME_IMAGES_WIDGETS_BUTTON_ICON_ROUND_HUGE_FILL_ACTION_ID));
-    setup_background.setPosition(11, 2, 46, 46);
+    setup_background.setPosition(266, 2, 46, 46);
     setup_background.setScalingAlgorithm(touchgfx::ScalableImage::NEAREST_NEIGHBOR);
     add(setup_background);
 
     icon_automode.setBitmap(touchgfx::Bitmap(BITMAP_CARGADOR_ID));
-    icon_automode.setPosition(14, 6, 40, 38);
+    icon_automode.setPosition(269, 6, 40, 38);
     icon_automode.setScalingAlgorithm(touchgfx::ScalableImage::NEAREST_NEIGHBOR);
     add(icon_automode);
 
     home_button.setBitmaps(Bitmap(BITMAP_CARGADOR_ID), Bitmap(BITMAP_TOCAR_ID));
     home_button.setBitmapXY(0, 0);
     home_button.setAction(flexButtonCallback);
-    home_button.setPosition(270, 1, 50, 51);
+    home_button.setPosition(6, 0, 50, 51);
     add(home_button);
 }
 

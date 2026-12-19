@@ -375,8 +375,8 @@
           {
             "Type": "ScrollableContainer",
             "Name": "scrollableContainer1",
-            "X": 270,
-            "Y": 3,
+            "X": 6,
+            "Y": 2,
             "Width": 47,
             "Height": 47,
             "HorizontalScrollEnabled": true,
@@ -411,7 +411,7 @@
           {
             "Type": "ScalableImage",
             "Name": "setup_background",
-            "X": 11,
+            "X": 266,
             "Y": 2,
             "Width": 46,
             "Height": 46,
@@ -421,7 +421,7 @@
           {
             "Type": "ScalableImage",
             "Name": "icon_automode",
-            "X": 14,
+            "X": 269,
             "Y": 6,
             "Width": 40,
             "Height": 38,
@@ -431,8 +431,7 @@
           {
             "Type": "FlexButton",
             "Name": "home_button",
-            "X": 270,
-            "Y": 1,
+            "X": 6,
             "Width": 50,
             "Height": 51,
             "ButtonTrigger": {
@@ -502,8 +501,8 @@
           {
             "Type": "ScrollableContainer",
             "Name": "scrollableContainer1",
-            "X": 270,
-            "Y": 3,
+            "X": 6,
+            "Y": 2,
             "Width": 47,
             "Height": 47,
             "HorizontalScrollEnabled": true,
@@ -538,7 +537,7 @@
           {
             "Type": "ScalableImage",
             "Name": "setup_background",
-            "X": 11,
+            "X": 265,
             "Y": 2,
             "Width": 46,
             "Height": 46,
@@ -548,7 +547,7 @@
           {
             "Type": "ScalableImage",
             "Name": "icon_setup",
-            "X": 12,
+            "X": 266,
             "Y": 7,
             "Width": 40,
             "Height": 37,
@@ -558,8 +557,7 @@
           {
             "Type": "FlexButton",
             "Name": "home_button",
-            "X": 270,
-            "Y": 1,
+            "X": 6,
             "Width": 50,
             "Height": 51,
             "ButtonTrigger": {
@@ -629,8 +627,8 @@
           {
             "Type": "ScrollableContainer",
             "Name": "scrollableContainer1",
-            "X": 270,
-            "Y": 3,
+            "X": 6,
+            "Y": 2,
             "Width": 47,
             "Height": 47,
             "HorizontalScrollEnabled": true,
@@ -665,7 +663,7 @@
           {
             "Type": "ScalableImage",
             "Name": "manual_background",
-            "X": 11,
+            "X": 266,
             "Y": 2,
             "Width": 46,
             "Height": 46,
@@ -675,7 +673,7 @@
           {
             "Type": "ScalableImage",
             "Name": "icon_manual",
-            "X": 14,
+            "X": 269,
             "Y": 6,
             "Width": 38,
             "Height": 37,
@@ -685,8 +683,7 @@
           {
             "Type": "FlexButton",
             "Name": "home_button",
-            "X": 270,
-            "Y": 1,
+            "X": 6,
             "Width": 50,
             "Height": 51,
             "ButtonTrigger": {
